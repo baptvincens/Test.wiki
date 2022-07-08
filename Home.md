@@ -1,5 +1,3 @@
 Welcome to the Test wiki! 
 This sentence uses `$` delimiters to show math inline: \newline
-2 + 2 = 4 \newline
-2 + 3 = 5 \newline
-\frac{2}{4} = 0.5
+\(E=mc^2\)，$$x_{1,2} = \frac{-b \pm \sqrt{b^2-4ac}}{2b}.$$
